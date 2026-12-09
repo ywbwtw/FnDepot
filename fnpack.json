@@ -12,7 +12,7 @@
       "desc": "让飞牛桌面播放你收藏的视频壁纸，支持多片段轮换、切换间隔、播放顺序与音量设置，并在飞牛桌面注册独立图标与设置窗口。<br><b>通用包：</b>x86 与 ARM 均可安装，应用本体为纯 Node.js + Shell，不含架构相关二进制；Node.js 运行时与 ffmpeg 取自系统。<br><b>端口：</b>不占用独立 TCP 端口，页面由飞牛网关经 Unix Socket（web.sock）转发，访问地址沿用网关端口（HTTP 5666 / HTTPS 5667），即 <code>https://NAS地址:5667/app/wallpaper/</code>。",
       "platform": ["all"],
       "categories": ["影音娱乐", "系统工具"],
-      "icon_url": "./wallpaper/ICON_256.PNG",
+      "icon_url": "https://gh-proxy.com/https://raw.githubusercontent.com/ywbwtw/FnDepot/main/wallpaper/ICON_256.PNG",
       "readme_url": "./wallpaper/README.md",
       "maintainer": "威风的龙",
       "maintainer_url": "https://www.fnnas.com",
