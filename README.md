@@ -16,6 +16,20 @@ https://github.com/ywbwtw/FnDepot
 | --- | --- | --- | --- |
 | `wallpaper` | 视频壁纸 | 1.0.16 | all |
 
+## 国内网络
+
+同步或下载失败通常是访问 GitHub 不通，在 FnDepot 设置里填一个加速源即可（实测可用）：
+
+```text
+https://gh-proxy.com
+```
+
+也可以直接把索引直链当作源地址添加：
+
+```text
+https://gh-proxy.com/https://raw.githubusercontent.com/ywbwtw/FnDepot/main/fnpack.json
+```
+
 ## 目录结构
 
 ```text
