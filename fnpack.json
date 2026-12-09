@@ -13,6 +13,10 @@
       "platform": ["all"],
       "categories": ["影音娱乐", "系统工具"],
       "icon_url": "https://gh-proxy.com/https://raw.githubusercontent.com/ywbwtw/FnDepot/main/wallpaper/ICON_256.PNG",
+      "preview_urls": [
+        "https://gh-proxy.com/https://raw.githubusercontent.com/ywbwtw/FnDepot/main/wallpaper/Preview/01.png",
+        "https://gh-proxy.com/https://raw.githubusercontent.com/ywbwtw/FnDepot/main/wallpaper/Preview/02.png"
+      ],
       "readme_url": "./wallpaper/README.md",
       "maintainer": "威风的龙",
       "maintainer_url": "https://www.fnnas.com",
