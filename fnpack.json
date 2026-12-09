@@ -1,0 +1,39 @@
+{
+  "schema_version": "2",
+  "source_info": {
+    "name": "柏涛的应用源",
+    "author": "柏涛",
+    "homepage": "https://github.com/ywbwtw/FnDepot",
+    "description": "个人维护的 fnOS 应用源。"
+  },
+  "apps": {
+    "wallpaper": {
+      "display_name": "视频壁纸",
+      "desc": "让飞牛桌面播放你收藏的视频壁纸，支持多片段轮换、切换间隔、播放顺序与音量设置，并在飞牛桌面注册独立图标与设置窗口。<br><b>通用包：</b>x86 与 ARM 均可安装，应用本体为纯 Node.js + Shell，不含架构相关二进制；Node.js 运行时与 ffmpeg 取自系统。<br><b>端口：</b>不占用独立 TCP 端口，页面由飞牛网关经 Unix Socket（web.sock）转发，访问地址沿用网关端口（HTTP 5666 / HTTPS 5667），即 <code>https://NAS地址:5667/app/wallpaper/</code>。",
+      "platform": ["all"],
+      "categories": ["影音娱乐", "系统工具"],
+      "icon_url": "./wallpaper/ICON_256.PNG",
+      "readme_url": "./wallpaper/README.md",
+      "maintainer": "威风的龙",
+      "maintainer_url": "https://www.fnnas.com",
+      "run_as": "root",
+      "install_type": "",
+      "is_docker": false,
+      "service_port": "",
+      "releases": {
+        "1.0.16": {
+          "changelog": "支持把收藏的视频作为飞牛桌面动态壁纸：多片段轮换、切换间隔自定义、播放顺序与音量可调，并在飞牛桌面注册独立图标与设置窗口。",
+          "updated_at": "2026-12-08T23:29:00+08:00",
+          "os_min_version": "1.2.0",
+          "packages": {
+            "all": {
+              "download_url": "./wallpaper/fpk/wallpaper_1.0.16_all.fpk",
+              "sha256": "ad39e8835812e25ae7fc9a3db3960945543de0a17165bbedda73f0758e584447",
+              "size": 59636
+            }
+          }
+        }
+      }
+    }
+  }
+}
