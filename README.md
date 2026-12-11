@@ -14,7 +14,7 @@ https://github.com/ywbwtw/FnDepot
 
 | appname | 名称 | 版本 | 架构 |
 | --- | --- | --- | --- |
-| `wallpaper` | 视频壁纸 | 1.0.16 | all |
+| `wallpaper` | 视频壁纸 | 1.0.21 | all |
 
 ## 国内网络
 
@@ -40,7 +40,8 @@ FnDepot/
     ├── README.md
     ├── Preview/                     # 截图（可选）
     └── fpk/
-        └── wallpaper_1.0.16_all.fpk
+        ├── wallpaper_1.0.16_all.fpk
+        └── wallpaper_1.0.21_all.fpk
 ```
 
 FPK 通过 `sha256` + `size` 校验，客户端下载后会强制比对。
